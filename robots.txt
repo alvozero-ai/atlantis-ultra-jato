@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# PRÉVIA: liberar quando fechar
+Sitemap: https://atlantis-ultra-jato.netlify.app/sitemap.xml
