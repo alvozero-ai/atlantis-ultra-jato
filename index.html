@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Rubik+Wet+Paint&family=Urbanist:wght@400;500;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoWash","name":"Atlantis Ultra Jato","slogan":"Seu carro merece um spa automotivo",
-"telephone":"+55 81 97109-4262","image":"img/logo-poseidon.jpg","priceRange":"$$",
+"telephone":"+55 81 98675-1461","image":"img/logo-poseidon.jpg","priceRange":"$$",
 "address":{"@type":"PostalAddress","streetAddress":"Av. Dr. Cláudio José Gueiros Leite, 6848","addressLocality":"Paulista","addressRegion":"PE","postalCode":"53429-000","addressCountry":"BR"},
 "geo":{"@type":"GeoCoordinates","latitude":-7.8980227,"longitude":-34.8257283},
 "openingHoursSpecification":[
@@ -33,7 +33,7 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Onde fica o Atlantis Ultra Jato?","acceptedAnswer":{"@type":"Answer","text":"Na Av. Dr. Cláudio José Gueiros Leite, 6848, Nossa Sra. do Ó, Paulista-PE, pertinho de Pau Amarelo e Janga."}},
+{"@type":"Question","name":"Onde fica o Atlantis Ultra Jato?","acceptedAnswer":{"@type":"Answer","text":"São duas unidades em Nossa Sra. do Ó, Paulista-PE: Unidade 1 na Av. Dr. Cláudio José Gueiros Leite, 6848, e Unidade 2 na R. Arquiteto José Geraldo de Castro Paes, 716, pertinho de Pau Amarelo e Janga."}},
 {"@type":"Question","name":"Qual o horário do Atlantis Ultra Jato?","acceptedAnswer":{"@type":"Answer","text":"Terça a sexta, das 8h às 17h30. Sábado e domingo, das 7h30 às 17h30. Segunda fechado."}},
 {"@type":"Question","name":"O Atlantis faz polimento e limpeza de couro?","acceptedAnswer":{"@type":"Answer","text":"Sim. Polimento, enceramento, remoção de arranhões, limpeza de couro e camurça, limpeza de carpetes e aspiração interna."}}]}
 </script>
@@ -319,6 +319,11 @@ h2.big em{font-style:normal;color:var(--cy);text-shadow:0 0 30px rgba(63,224,255
 /* onde */
 .onde{display:grid;grid-template-columns:1fr 1.15fr;gap:26px}
 @media(max-width:860px){.onde{grid-template-columns:1fr}}
+.unids{display:grid;gap:10px;margin-bottom:16px}
+.unid{text-align:left;padding:14px 16px;border-radius:14px;border:1px solid rgba(120,220,255,.25);background:rgba(255,255,255,.03);color:inherit;font:inherit;cursor:pointer;transition:.25s}
+.unid b{display:block;color:#7fe3ff;font-size:15px;letter-spacing:.04em;margin-bottom:4px}
+.unid span{font-size:15px;opacity:.85;line-height:1.45}
+.unid.on{border-color:#38d9ff;background:rgba(56,217,255,.1);box-shadow:0 0 0 1px #38d9ff inset}
 .onde iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:var(--r);filter:invert(.92) hue-rotate(185deg) saturate(.7) brightness(.9)}
 .hor{list-style:none;margin:16px 0 24px}
 .hor li{display:flex;justify-content:space-between;padding:10px 14px;border-radius:12px;color:#cfe0ef}
@@ -370,7 +375,7 @@ footer a{color:var(--cy)}
 <nav class="pill" id="pill" aria-label="Menu">
   <img src="img/logo-flat.jpg" alt="Atlantis Ultra Jato">
   <a class="k" href="#sobre">Sobre</a><a class="k" href="#antes-depois">Antes e depois</a><a class="k" href="#servicos">Serviços</a><a class="k" href="#avaliacoes">Avaliações</a><a class="k" href="#onde">Onde fica</a>
-  <a class="btn btn-wa" href="https://wa.me/5581971094262?text=Oi%20Atlantis!%20Vi%20o%20site%20e%20quero%20agendar%20uma%20lavagem." target="_blank" rel="noopener">Agendar</a>
+  <a class="btn btn-wa" href="https://wa.me/558186751461?text=Oi%20Atlantis!%20Vi%20o%20site%20e%20quero%20agendar%20uma%20lavagem." target="_blank" rel="noopener">Agendar</a>
 </nav>
 
 <!-- ===== MERGULHO ===== -->
@@ -382,7 +387,7 @@ footer a{color:var(--cy)}
 
     <div class="hero" id="heroL">
       <nav class="hnav l" aria-label="Seções"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#antes-depois">Antes e depois</a></nav>
-      <nav class="hnav r" aria-label="Contato"><a href="#avaliacoes">Avaliações</a><a href="#onde">Onde fica</a><a href="https://wa.me/5581971094262" target="_blank" rel="noopener">WhatsApp</a></nav>
+      <nav class="hnav r" aria-label="Contato"><a href="#avaliacoes">Avaliações</a><a href="#onde">Onde fica</a><a href="https://wa.me/558186751461" target="_blank" rel="noopener">WhatsApp</a></nav>
       <h1 class="bigname">ATLANTIS<span class="sr"> Ultra Jato, lava jato em Paulista-PE</span></h1>
       <div class="deus" id="deus"><img src="img/logo-poseidon.png" alt="Logo Atlantis Ultra Jato: Poseidon com tridente sobre um carro"></div>
       <div class="bio"><b>Atlantis Ultra Jato</b> é o lava jato e estética automotiva de Nossa Sra. do Ó, em Paulista-PE, pertinho de Pau Amarelo. Lavagem completa, polimento, couro e camurça. <b>Nota 5,0 no Google.</b><div class="st"><span class="dot" id="dot1"></span><span id="st1">Terça a domingo</span></div></div>
@@ -538,7 +543,7 @@ footer a{color:var(--cy)}
         <h2 style="margin:12px 0 10px">Leva <span style="color:var(--cy)">e</span> traz</h2>
         <p class="lead">Sem tempo de vir até aqui? O Atlantis busca teu carro e devolve brilhando. Pergunta no WhatsApp se atende tua rua.</p>
         <ul><li>Pau Amarelo, Janga, Nossa Sra. do Ó e redondeza</li><li>Combina o horário pelo WhatsApp</li><li>Pix, cartão ou dinheiro</li></ul>
-        <a class="btn btn-cy" href="https://wa.me/5581971094262?text=Oi%20Atlantis!%20Voc%C3%AAs%20fazem%20leva%20e%20traz%20aqui%20na%20minha%20rua%3F" target="_blank" rel="noopener">Pedir leva e traz</a>
+        <a class="btn btn-cy" href="https://wa.me/558186751461?text=Oi%20Atlantis!%20Voc%C3%AAs%20fazem%20leva%20e%20traz%20aqui%20na%20minha%20rua%3F" target="_blank" rel="noopener">Pedir leva e traz</a>
       </div>
     </div>
   </div>
@@ -576,14 +581,18 @@ footer a{color:var(--cy)}
     <div class="sobe">
       <div class="kick">// Onde fica</div>
       <h2 class="big" style="margin:12px 0 14px">Vem <em>mergulhar</em></h2>
-      <p style="font-size:17px">📍 Av. Dr. Cláudio José Gueiros Leite, 6848<br>Nossa Sra. do Ó · Paulista-PE · 53429-000</p>
+      <p style="font-size:17px;margin-bottom:12px">São <b>duas unidades</b> em Nossa Sra. do Ó. Toque para ver no mapa:</p>
+      <div class="unids">
+        <button class="unid on" data-lat="-7.8980227" data-lng="-34.8257283"><b>Unidade 1</b><span>Av. Dr. Cláudio José Gueiros Leite, 6848<br>Nossa Sra. do Ó · Paulista-PE · 53429-000</span></button>
+        <button class="unid" data-lat="-7.9019956" data-lng="-34.831802"><b>Unidade 2</b><span>R. Arquiteto José Geraldo de Castro Paes, 716<br>Nossa Sra. do Ó · Paulista-PE · 53431-832</span></button>
+      </div>
       <ul class="hor" id="hor"></ul>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn btn-cy" href="https://www.google.com/maps/dir/?api=1&destination=-7.8980227,-34.8257283" target="_blank" rel="noopener">🧭 Traçar rota</a>
-        <a class="btn btn-ol" href="tel:+5581971094262">📞 Ligar</a>
+        <a class="btn btn-cy" id="rota" href="https://www.google.com/maps/dir/?api=1&destination=-7.8980227,-34.8257283" target="_blank" rel="noopener">🧭 Traçar rota</a>
+        <a class="btn btn-ol" href="tel:+5581986751461">📞 Ligar</a>
       </div>
     </div>
-    <iframe class="sobe" title="Mapa do Atlantis Ultra Jato" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-7.8980227,-34.8257283&z=16&output=embed"></iframe>
+    <iframe class="sobe" id="mapaU" title="Mapa do Atlantis Ultra Jato" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-7.8980227,-34.8257283&z=16&output=embed"></iframe>
   </div>
 </section>
 
@@ -600,23 +609,24 @@ footer a{color:var(--cy)}
 
 <section style="padding:30px 0 30px"><div class="wrap" style="max-width:780px;color:var(--mut);font-size:15px">
 <h2 style="font-size:22px;color:#fff;margin-bottom:8px">Lava jato em Paulista-PE, perto de Pau Amarelo</h2>
-<p>O <b>Atlantis Ultra Jato</b> fica na Av. Dr. Cláudio José Gueiros Leite, 6848, em <b>Nossa Senhora do Ó, Paulista-PE</b>, pertinho de Pau Amarelo e do Janga. Faz lavagem completa de carro, aspiração interna, limpeza de carpetes, limpeza de couro e camurça, polimento, enceramento, remoção de arranhões e leva e traz. Procurando <b>lava jato perto de mim em Paulista</b> ou <b>estética automotiva em Pau Amarelo</b>? Chama no WhatsApp (81) 97109-4262 e marca teu horário.</p>
+<p>O <b>Atlantis Ultra Jato</b> tem duas unidades em <b>Nossa Senhora do Ó, Paulista-PE</b>: na Av. Dr. Cláudio José Gueiros Leite, 6848, e na R. Arquiteto José Geraldo de Castro Paes, 716, pertinho de Pau Amarelo e do Janga. Faz lavagem completa de carro, aspiração interna, limpeza de carpetes, limpeza de couro e camurça, polimento, enceramento, remoção de arranhões e leva e traz. Procurando <b>lava jato perto de mim em Paulista</b> ou <b>estética automotiva em Pau Amarelo</b>? Chama no WhatsApp (81) 98675-1461 e marca teu horário.</p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <img src="img/logo-poseidon.png" alt="Atlantis Ultra Jato" loading="lazy">
     <div style="color:#fff;font-weight:600">Seu carro merece um spa automotivo</div>
-    <div style="margin:10px 0"><a href="https://www.instagram.com/atlantisultrajato/" target="_blank" rel="noopener">@atlantisultrajato</a> · (81) 97109-4262</div>
+    <div style="margin:10px 0"><a href="https://www.instagram.com/atlantisultrajato/" target="_blank" rel="noopener">@atlantisultrajato</a> · (81) 98675-1461</div>
     <div style="font-size:12px;margin-top:18px">Site feito pela <a href="https://alvozero-siteplaca.netlify.app" target="_blank" rel="noopener">Alvo Zero</a></div>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/5581971094262?text=Oi%20Atlantis!%20Vi%20o%20site%20e%20quero%20agendar%20uma%20lavagem." target="_blank" rel="noopener" aria-label="Chamar o Atlantis no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6a11.9 11.9 0 0 0 5.7 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<a class="fab" href="https://wa.me/558186751461?text=Oi%20Atlantis!%20Vi%20o%20site%20e%20quero%20agendar%20uma%20lavagem." target="_blank" rel="noopener" aria-label="Chamar o Atlantis no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6a11.9 11.9 0 0 0 5.7 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg></a>
 <div class="cur" id="cur" aria-hidden="true"></div>
 
 <script>
-const WA='5581971094262';
+const WA='558186751461';
+document.querySelectorAll('.unid').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.unid').forEach(x=>x.classList.toggle('on',x===b));const c=b.dataset.lat+','+b.dataset.lng;document.getElementById('mapaU').src='https://maps.google.com/maps?q='+c+'&z=16&output=embed';document.getElementById('rota').href='https://www.google.com/maps/dir/?api=1&destination='+c}));
 if('scrollRestoration' in history)history.scrollRestoration='manual';scrollTo(0,0);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
